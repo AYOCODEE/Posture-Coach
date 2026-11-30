@@ -20,7 +20,7 @@ Feeds the capstone: `features.py`, `smoothing.py` and `classifier.py` must be im
 ## Mon: Write the README first (1 h)
 - [x] README: problem, success metric, done-when test
 - [x] `docs/PLAN.md`, `docs/EVAL.md`, `docs/ARCHITECTURE.md`
-- [ ] `git init`, first commit (you do this)
+- [x] `git init`, first commit (you do this)
 
 ## Tue–Thu: Build the core loop end to end (5 h)
 

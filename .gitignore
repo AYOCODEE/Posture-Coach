@@ -1,0 +1,15 @@
+# Python / tooling
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Downloaded or generated model files (rebuild with scripts/download_model.py and `posture-coach train`)
+models/
+
+# Personal outputs: demo videos and daily history stay local
+*.mp4
+data/history.csv
+
+.env
